@@ -1,0 +1,4 @@
+python-pptx
+markdown2
+watchdog
+xhtml2pdf
